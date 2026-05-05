@@ -1,0 +1,3 @@
+payer,brand,status,effective_date
+PayerX,BrandA,Restricted,2025-04-01
+PayerY,BrandA,Preferred,2025-03-01
